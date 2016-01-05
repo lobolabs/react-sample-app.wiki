@@ -6,14 +6,15 @@
 # Home page Desktop
 ![first image](https://github.com/lobolabs/react-sample-app/wiki/images/mockups/home-desktop.png)
 
-# View Names Mobile
-![first image](https://github.com/lobolabs/react-sample-app/wiki/images/mockups/view-names-mobile.png)
-
-# View Names Desktop
-![first image](https://github.com/lobolabs/react-sample-app/wiki/images/mockups/enter-names-desktop.png)
-
 # Enter Name Mobile
 ![first image](https://github.com/lobolabs/react-sample-app/wiki/images/mockups/enter-name-desktop.png)
 
 # Enter Name Desktop
 ![first image](https://github.com/lobolabs/react-sample-app/wiki/images/mockups/enter-name-mobile.png)
+
+# View Names Mobile
+![first image](https://github.com/lobolabs/react-sample-app/wiki/images/mockups/view-names-mobile.png)
+
+# View Names Desktop
+![first image](https://github.com/lobolabs/react-sample-app/wiki/images/mockups/view-names-desktop.png)
+
